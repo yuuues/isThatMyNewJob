@@ -62,7 +62,7 @@ _LINEAS_VACIAS = re.compile(r"\n{3,}")
 # le importa que mande estas dos cabeceras. Por eso nos identificamos con nuestro nombre
 # en vez de disfrazarnos de navegador: no hace falta y sería mentir sin ganar nada.
 CABECERAS = {
-    "User-Agent": "isThatMyNewJob/1.0 (uso personal; +kevin@kcsystem.es)",
+    "User-Agent": "isThatMyNewJob/1.0 (uso personal)",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
 }
